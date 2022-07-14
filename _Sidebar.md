@@ -1,5 +1,6 @@
-### [Home](https://github.com/JUSTCOOP/dungeon_crawler/wiki)
-***
+<h2>
+<a id="user-content-home" class="anchor" href="#home" aria-hidden="true"></a><a href="wiki/home">Home</a>
+</h2>
 <ul>
   <li>Top level page
     <ul>
