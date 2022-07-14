@@ -1,2 +1,2 @@
 <p align="center"><img width="400" src="https://i.postimg.cc/Hk5s1318/dcw.png" alt="Dungeon Crawler Logo"></p>
-<p align="center"></p>
+<p align="center"><h3 align="center">Hey, explorer! Welcome to Dungeon Crawler main wiki page!</h1></p>
