@@ -4,4 +4,4 @@
 </h2>
 <h3>
 <a id="user-content-administrators-guide" class="anchor" href="#administrators-guide" aria-hidden="true"></a>
-Administrator's guide</h3>
+Main information</h3>
